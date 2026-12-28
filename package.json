@@ -1,0 +1,12 @@
+{
+  "name": "phish-guard",
+  "private": true,
+  "description": "A phishing risk dashboard for URLs and emails with optional Groq explanations.",
+  "repository": "github:therahulraj17/PHISHGAURD",
+  "scripts": {
+    "setup": "npm ci --prefix backend",
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "test": "npm --prefix backend test"
+  }
+}

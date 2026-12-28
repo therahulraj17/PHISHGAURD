@@ -1,0 +1,32 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+.npm/
+.next/
+*.log
+*.tsbuildinfo
+
+# Local configuration and secrets
+.env
+.env.*
+!backend/.env.example
+.npmrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.local
+
+# Editors, operating systems and local tools
+.vscode/
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.swp
