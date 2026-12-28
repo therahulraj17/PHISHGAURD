@@ -2,6 +2,18 @@
 
 Phish-Guard is a local dashboard for checking suspicious URLs and emails. It shows a risk score from 0 to 100 and explains which signals contributed to the result. The scanner calculates the score using rules. Groq can optionally explain the findings.
 
+## Screenshots
+
+### URL scanner
+
+![Phish-Guard dashboard with the URL input and list of security checks](docs/screenshots/dashboard.png)
+
+### Email scan results
+
+The scanner scored this fictional email **75/100** and highlighted phrases that pressure the reader to act quickly.
+
+![Email report showing a danger verdict and highlighted phrases including “urgent” and “within 24 hours”](docs/screenshots/email-report.png)
+
 ## Quick start
 
 Install Node.js 18 or newer with npm, then run these commands in a terminal.
